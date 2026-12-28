@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <title>Drawn stand-in for the Blink camera</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2d30"/><stop offset="1" stop-color="#3d4044"/></linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4d51"/><stop offset="1" stop-color="#26282b"/></linearGradient>
+    <radialGradient id="lamp" cx=".72" cy=".28" r=".5"><stop offset="0" stop-color="#d9dadc" stop-opacity=".35"/><stop offset="1" stop-color="#d9dadc" stop-opacity="0"/></radialGradient>
+    <pattern id="paving" width="36" height="18" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)"><path d="M0 0H36M0 9H36M0 0V9M18 9V18" stroke="#5b5f64" stroke-width="1" fill="none" opacity=".45"/></pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <path d="M0 150 L120 120 L250 132 L380 108 L520 126 L640 112 V200 H0Z" fill="#33363a"/>
+  <rect x="420" y="70" width="6" height="120" fill="#55585d"/><circle cx="423" cy="68" r="7" fill="#e6e7e8"/>
+  <rect width="640" height="360" fill="url(#lamp)"/>
+  <path d="M0 190 H640 V360 H0Z" fill="url(#ground)"/>
+  <path d="M0 190 H640 V360 H0Z" fill="url(#paving)"/>
+  <g fill="#1d1f22" stroke="#6b6f74" stroke-width="2">
+    <path d="M40 300 q10-60 70-70 h120 q50 8 70 60 v40 h-260z"/>
+    <path d="M400 250 q14-46 64-52 h96 q40 6 56 50 v34 h-216z"/>
+  </g>
+  <g fill="#0f1012"><circle cx="95" cy="335" r="22"/><circle cx="265" cy="335" r="22"/><circle cx="450" cy="285" r="18"/><circle cx="585" cy="285" r="18"/></g>
+  <g fill="#8a8e93" opacity=".6"><rect x="120" y="244" width="70" height="26" rx="4"/><rect x="465" y="210" width="56" height="22" rx="4"/></g>
+  <text x="16" y="28" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#e8e9ea" opacity=".85">Front camera · demo</text>
+  <text x="624" y="344" text-anchor="end" font-family="-apple-system, Roboto, sans-serif" font-size="13" fill="#e8e9ea" opacity=".7">Drawing, not a live feed</text>
+</svg>

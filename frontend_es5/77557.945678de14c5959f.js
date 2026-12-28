@@ -1,0 +1,1 @@
+"use strict";(self.rspackChunkhome_assistant_frontend=self.rspackChunkhome_assistant_frontend||[]).push([[77557],{38612(s,e,a){a.d(e,{},{d:s=>{switch(s.language){case"cs":case"de":case"fi":case"fr":case"sk":case"sv":return" ";default:return""}}})}}]);

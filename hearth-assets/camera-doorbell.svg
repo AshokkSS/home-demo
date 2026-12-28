@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640">
+  <title>Drawn stand-in for the doorbell camera</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2c2f"/><stop offset=".45" stop-color="#3c3f43"/><stop offset="1" stop-color="#1f2123"/></linearGradient>
+    <radialGradient id="v" cx=".5" cy=".55" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
+    <radialGradient id="lamp" cx=".56" cy=".36" r=".18"><stop offset="0" stop-color="#f1f2f3" stop-opacity=".8"/><stop offset="1" stop-color="#f1f2f3" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="480" height="640" fill="url(#g)"/>
+  <path d="M0 300 Q120 270 240 282 T480 270 V330 H0Z" fill="#45484c"/>
+  <g fill="#2f3235"><path d="M30 300 l60-46 60 46z"/><path d="M300 290 l70-52 70 52z"/></g>
+  <rect width="480" height="640" fill="url(#lamp)"/>
+  <path d="M-40 640 Q120 380 240 330 Q360 380 520 640Z" fill="#4d5055"/>
+  <g stroke="#60646a" stroke-width="1.2" opacity=".5" fill="none"><path d="M90 640 Q170 420 240 340"/><path d="M390 640 Q310 420 240 340"/><path d="M0 560 H480M30 480 H450M100 410 H380"/></g>
+  <g fill="#1a1c1e" stroke="#73777c" stroke-width="2">
+    <path d="M-30 560 q30-120 120-130 h40 q30 30 30 120 v60 h-190z"/>
+    <path d="M510 520 q-30-110 -110-118 h-36 q-26 26 -26 108 v56 h172z"/>
+  </g>
+  <g fill="#0e0f10"><circle cx="70" cy="610" r="30"/><circle cx="420" cy="570" r="26"/></g>
+  <rect width="480" height="640" fill="url(#v)"/>
+  <text x="464" y="34" text-anchor="end" font-family="-apple-system, Roboto, sans-serif" font-size="18" fill="#e8e9ea" opacity=".8">Nest · demo</text>
+  <text x="240" y="620" text-anchor="middle" font-family="-apple-system, Roboto, sans-serif" font-size="16" fill="#e8e9ea" opacity=".7">Drawing, not a live feed</text>
+</svg>
